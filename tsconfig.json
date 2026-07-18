@@ -27,6 +27,7 @@
       "@ohif/mode-ultrasound-pleura-bline": ["./modes/usAnnotation/src"],
       "@ohif/extension-cornerstone": ["./extensions/cornerstone/src"],
       "@ohif/extension-dicom-pdf": ["./extensions/dicom-pdf/src"],
+      "@ohif/extension-pacs-search": ["./extensions/pacs-search/src"],
       "@state": ["./platform/app/src/state"]
     }
   },

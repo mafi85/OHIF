@@ -65,6 +65,11 @@
     {
       "packageName": "@ohif/extension-ultrasound-pleura-bline",
       "version": "3.0.0"
+    },
+    {
+      "packageName": "@ohif/extension-pacs-search",
+      "default": false,
+      "version": "0.0.1"
     }
   ],
   "modes": [

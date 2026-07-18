@@ -1,0 +1,4 @@
+# Nur die API-Endpunkte ausliefern, config.php/lib.php nicht direkt aufrufbar machen.
+<FilesMatch "^(config|lib)\.php$">
+    Require all denied
+</FilesMatch>
